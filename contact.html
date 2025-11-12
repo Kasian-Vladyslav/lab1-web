@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контактна інформація та форми зворотного зв'язку">
+    <meta name="author" content="Касян Владислав">
+    <title>Контакти - Сайт про Кріштіану Роналду</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1><a href="index.html" style="color: white; text-decoration: none;">Кріштіану Роналду: Шлях Легенди</a></h1>
+    </header>
+
+   <main>
+    <div class="top-content-container">
+        
+        <section class="info-section">
+            <h3>Феномен Роналду: Більше, ніж футбол</h3>
+            <img src="images/ronaldo-float1.jpg" alt="Роналду" class="float-left">
+            <p>
+                <strong>Кріштіану Роналду — це не просто футболіст, а справжній феномен, побудований на титанічній праці та самодисципліні.</strong> 
+                Його довголіття на найвищому рівні є прямим результатом неймовірної відданості справі. На відміну від багатьох талановитих гравців, які покладалися лише на природні дані, Роналду зробив своє тіло ідеальним інструментом для досягнення цілей. Його тренувальний режим включає не тільки роботу з командою, а й години індивідуальних занять у тренажерному залі, спеціальні дієти, кріотерапію для відновлення та суворий контроль сну. Саме цей професіоналізм дозволив йому залишатися на піку форми навіть після 35 років, що є рідкістю у сучасному футболі.
+            </p>
+            
+            <img src="images/ronaldo-float2.jpg" alt="Роналду в діловому костюмі" class="float-right">
+            <p>
+                Його вплив виходить далеко за межі футбольного поля. Роналду став глобальною іконою та одним із найвпізнаваніших брендів у світі. З багатомільйонною армією підписників у соціальних мережах він є найпопулярнішою людиною в Instagram, що дає йому колосальний вплив на аудиторію. Його бренд <strong>CR7</strong> охоплює широкий спектр продуктів: від одягу та парфумів до готелів та фітнес-центрів. Ця комерційна імперія демонструє його гострий розум не лише у спорті, але й у бізнесі, перетворюючи його на рольову модель для мільйонів.
+            </p>
+            <p>
+                Протягом кар'єри його стиль гри значно еволюціонував. У "Манчестер Юнайтед" він був яскравим вінгером, що вражав публіку фінтами та швидкістю. В "Реал Мадриді" він трансформувався у нестримну машину для забивання голів, адаптувавши свою гру для максимальної ефективності. Ця здатність змінюватися та пристосовуватися є ще однією ознакою його величі та футбольного інтелекту.
+            </p>
+        </section>
+
+        <section class="image-stack-section">
+            <div class="image-stack">
+                <img src="images/ronaldo-stack1.jpg" alt="Роналду 3" class="stack-photo photo1">
+                <img src="images/ronaldo-stack2.jpg" alt="Роналду 2" class="stack-photo photo2">
+                <img src="images/ronaldo-stack3.jpg" alt="Роналду 1" class="stack-photo photo3">
+            </div>
+            <p class="position-note">Тут використано абсолютне та відносне позиціонування для нашарування елементів.</p>
+        </section>
+    </div>
+
+    <nav class="form-nav">
+        <a href="#form-registration">Форма реєстрації</a>
+        <a href="#form-login">Форма входу</a>
+        <a href="#form-feedback">Форма зворотнього зв'язку</a>
+    </nav>
+    
+    <div class="forms-container">
+
+        <section id="form-registration" class="form-wrapper">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Форма реєстрації</legend>            
+                    
+                    <label for="avatar-upload" class="avatar-label" title="Натисніть, щоб завантажити фото">
+    <div class="avatar-placeholder"></div>
+</label>
+<input type="file" id="avatar-upload" name="avatar" accept="image/png, image/jpeg" class="hidden-file-input">
+                    
+                    <div class="form-grid">
+                        <div class="form-column">
+                            <label for="reg-name">Ім'я</label>
+                            <input type="text" id="reg-name" name="name" placeholder="Ім'я" required>
+
+                            <label for="reg-lastname">Прізвище</label>
+                            <input type="text" id="reg-lastname" name="lastname" placeholder="Прізвище" required>
+
+                            <div class="radio-group">
+                                <p>Стать:</p>
+                                <input type="radio" id="male" name="gender" value="male">
+                                <label for="male">Чоловіча</label>
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">Жінка</label>
+                            </div>
+
+                            <label for="age">Вік</label>
+                            <input type="number" id="age" name="age" min="16" max="100" value="18">
+
+                            <label for="birthdate">Дата народження</label>
+                            <input type="date" id="birthdate" name="birthdate">
+                        </div>
+                        
+                        <div class="form-column">
+                             <label for="country">Країна проживання</label>
+                            <select id="country" name="country">
+                                <option value="">Оберіть країну проживання</option>
+                                <option value="ua">Україна</option>
+                                <option value="pl">Польща</option>
+                                <option value="de">Німеччина</option>
+                                <option value="pt">Португалія</option>
+                            </select>
+
+                            <label for="phone">Номер телефону</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+38(0XX)XXX-XX-XX">
+
+                            <label for="social">Соцмережа</label>
+                            <input type="url" id="social" name="social" placeholder="Посилання на соц.мережу">
+
+                            <label for="reg-email">Електронна пошта</label>
+                            <input type="email" id="reg-email" name="email" placeholder="Ел. пошта" required>
+                            
+                            <label for="reg-password">Пароль</label>
+                            <input type="password" id="reg-password" name="password" minlength="8" placeholder="Пароль" required>
+                        </div>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">Чи згодні Ви з умовами?</label>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="submit">Зареєструватися</button>
+                        <button type="reset">Відміна</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="form-login" class="form-wrapper">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Форма входу</legend>
+                    <label for="login">Логін</label>
+                    <input type="text" id="login" name="login" placeholder="Логін" required>
+                    <label for="login-password">Пароль</label>
+                    <input type="password" id="login-password" name="password" placeholder="Пароль" required>
+                    <div class="button-group">
+                        <button type="submit">Вхід</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="form-feedback" class="form-wrapper">
+            <form action="#" method="post">
+                 <fieldset>
+                    <legend>Форма зворотнього зв'язку</legend>
+                    <div class="form-grid">
+                        <div class="form-column">
+                            <label for="feedback-name">Ім'я</label>
+                            <input type="text" id="feedback-name" name="name" placeholder="Ім'я" required>
+                             <label for="feedback-email">Ел. пошта</label>
+                            <input type="email" id="feedback-email" name="email" placeholder="Ел. пошта" required>
+                            <label for="subject">Тема повідомлення</label>
+                            <select id="subject" name="subject">
+                                <option value="general">Загальне питання</option>
+                                <option value="partnership">Співпраця</option>
+                                <option value="bug">Повідомити про помилку</option>
+                            </select>
+                        </div>
+                        <div class="form-column">
+                             <label for="message">Повідомлення</label>
+                            <textarea id="message" name="message" rows="7" placeholder="Ваше повідомлення..." required></textarea>
+                        </div>
+                    </div>
+                    <div class="button-group">
+                        <button type="submit">Відправити</button>
+                    </div>
+                 </fieldset>
+            </form>
+        </section>
+    </div>
+</main>
+    <footer>        
+        <div class="social-icons">
+            <a href="https://www.instagram.com/cristiano/" target="_blank" title="Instagram">
+                <img src="images/instagram-button-icon.png" alt="Instagram">
+            </a>
+            <a href="https://www.facebook.com/Cristiano/" target="_blank" title="Facebook">
+                <img src="images/Facebook_Logo.png" alt="Facebook">
+            </a>
+            <a href="https://twitter.com/cristiano" target="_blank" title="X (Twitter)">
+                <img src="images/twitter-x.webp" alt="X (Twitter)">
+            </a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
